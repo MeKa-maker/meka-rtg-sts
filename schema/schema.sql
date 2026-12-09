@@ -460,34 +460,6 @@ ON photos(component_type, component_id);
 CREATE INDEX idx_photos_type
 ON photos(photo_type);
 
--- =====================================================
--- DONNÉES DE BASE RECOMMANDÉES
--- =====================================================
-
-INSERT INTO functions (
-    engine_type_id,
-    name,
-    function_type,
-    display_order
-)
-SELECT
-    0,
-    '',
-    '',
-    0
-WHERE 0;
-
--- Fonctions principales attendues :
--- Levage
--- Chariot
--- Translation
-
--- Fonctions support attendues :
--- Commande
--- Communication
--- Supervision
--- Alimentation
--- Autre
 
 -- =====================================================
 -- FIN DU SCHEMA V6
