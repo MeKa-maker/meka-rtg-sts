@@ -280,7 +280,7 @@ CREATE TABLE documents (
 
     file_name TEXT NOT NULL,
 
-    r2_path TEXT NOT NULL,
+    file_path TEXT NOT NULL,
 
     uploaded_by INTEGER,
 
@@ -391,7 +391,7 @@ CREATE TABLE photos (
 
     description TEXT,
 
-    r2_path TEXT NOT NULL,
+    file_path TEXT NOT NULL,
 
     uploaded_by INTEGER,
 
