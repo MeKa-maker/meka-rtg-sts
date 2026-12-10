@@ -1,0 +1,74 @@
+    color: white;
+
+    padding: 12px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+}
+
+.modal-content button:hover {
+
+    background: var(--meka-turquoise);
+}
+
+/* =====================================================
+   RESPONSIVE
+   ===================================================== */
+
+@media(max-width:900px) {
+
+    .sidebar {
+
+        display: none;
+    }
+
+    .header {
+
+        flex-wrap: wrap;
+
+        height: auto;
+
+        padding: 15px;
+    }
+
+    .header-center {
+
+        order: 3;
+
+        width: 100%;
+
+        margin-top: 10px;
+    }
+
+    .layout {
+
+        height: auto;
+    }
+
+    .main-card {
+
+        width: 100%;
+        max-width: 400px;
+    }
+
+}
+
+@media(max-width:600px) {
+
+    .card-title {
+
+        font-size: 34px;
+    }
+
+    .logo-meka {
+
+        height: 42px;
+    }
+
+    .logo-cit {
+
+        height: 32px;
+    }
+
+}
