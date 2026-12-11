@@ -3,7 +3,8 @@
    Frontend V1 Premium
    ===================================================== */
 
-const API_BASE = window.location.origin;
+const API_BASE =
+"https://meka-rtg-sts.kauljeancharles.workers.dev";
 
 const contentArea =
 document.getElementById("contentArea");
